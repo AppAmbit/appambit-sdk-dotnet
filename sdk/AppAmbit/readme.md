@@ -60,7 +60,7 @@ Add the package to your project:
 ```bash
 dotnet add package com.AppAmbit.Sdk
 # or specify version
-dotnet add package com.AppAmbit.Sdk --version 4.2.1
+dotnet add package com.AppAmbit.Sdk --version 4.2.2
 ```
 
 Or, using Visual Studio:
