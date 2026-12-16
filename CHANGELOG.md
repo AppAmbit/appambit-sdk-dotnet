@@ -1,3 +1,11 @@
+## Version 4.2.2
+
+### AppAmbit
+
+* **[Security]** Updated SQLite dependency to fix a known vulnerability.
+
+---
+
 ## Version 4.2.1
 
 ### AppAmbit
